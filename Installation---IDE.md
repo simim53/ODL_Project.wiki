@@ -1,1 +1,0 @@
-Eclipse + Maven + plugins (GIT + Sonar)
